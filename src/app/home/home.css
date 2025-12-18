@@ -1,0 +1,33 @@
+.sub-box {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 32px;
+    background: linear-gradient(135deg, #f5f8ff, #ffffff);
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.sub-box h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e3a8a; /* deep corporate blue */
+    margin-bottom: 16px;
+}
+
+.sub-box h4 {
+    font-size: 18px;
+    font-weight: 500;
+    font-style: italic;
+    color: #475569; /* soft slate */
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.sub-box p {
+    font-size: 16px;
+    color: #334155;
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 0 auto;
+}

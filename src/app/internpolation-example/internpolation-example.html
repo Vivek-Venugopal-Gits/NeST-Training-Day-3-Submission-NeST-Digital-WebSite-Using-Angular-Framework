@@ -1,0 +1,15 @@
+<div
+  class="card"
+  style="width: 18rem;"
+  *ngFor="let item of cards; let i = index"
+>
+  <img [src]="item.image" class="card-img-top" [alt]="item.title">
+
+  <div class="card-body">
+    <h5 class="card-title">{{ item.title }}</h5>
+    <p class="card-text">
+      Some quick example text to build on the card title.
+    </p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>

@@ -1,0 +1,53 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid bg-white">
+
+        <a class="navbar-brand" href="index.html">
+            <img src="images/NeST-Logo.png"
+                 alt="NeST Digital"
+                 width="180">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-3 mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link" style="font-size: large;" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" style="font-size: large;"
+                       routerLink="/about">
+                        About Us
+                    </a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link active" style="font-size: large;"  role="button"
+                       data-bs-toggle="dropdown" aria-expanded="false">
+                        Services
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" routerLink="/services">Our Services</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" routerLink="/services/cloudservices">Cloud Services</a></li>
+                        <li><a class="dropdown-item" routerLink="services/cybersecurity">Cyber Security</a></li>
+                        <li><a class="dropdown-item" routerLink="services/dataengineering">Data Engineering</a></li>
+                        <li><a class="dropdown-item" routerLink="services/devops">DevOps</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="nav-item" style="margin-right: 80px;">
+            <a class="btn btn-primary active" routerLink="/contact">Contact Us</a>
+        </div>
+    </div>
+</nav>
